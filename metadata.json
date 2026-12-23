@@ -1,0 +1,6 @@
+{
+  "name": "ScrimHub FC",
+  "description": "Verified eFootball scrim and matchmaking hub with live lobbies, player search, and real-time chat synced across iPhone and Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
